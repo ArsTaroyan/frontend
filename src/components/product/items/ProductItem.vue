@@ -73,7 +73,6 @@ defineProps<{
   width: 100%;
   height: 100%;
   object-fit: contain;
-  padding: 14px;
 
   transform: scale(1);
   transition:
